@@ -1,0 +1,74 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+body{
+    font-family:sans-serif;
+    color:Black;
+    background-color: white;
+    padding: 10px;
+    text-align: Center;
+
+}
+header{
+    background-color: lightcyan;
+    color:black;
+    padding: 40px 40px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+header h1{
+    font-size:40px;
+    margin-bottom: 20px;
+}
+header h2{
+    font-size: 20px;
+    font-weight: normal;
+}
+section{
+    background-color: hsl(20, 66%, 48%);
+    margin: auto;
+    max-width:700px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 10px whitesmoke;
+}
+/* Section Heading */
+section h2{
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+section p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Image */
+section img{
+    width: 100%;
+    max-width: 200px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Button */
+.cta-button{
+    display: inline-block;
+    background-color: #43a047;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.cta-button:hover{
+    background-color: #1b5e20;
+    transform: scale(1.05);
+}
